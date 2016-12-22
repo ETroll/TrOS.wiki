@@ -3,9 +3,9 @@
 * Memory manager
 * Scheduling
 * ELF loading and execution
+* Blocking IO
 
 # Roadmap
-* Blocking IO
 * Threading
 * LUA integration
 * Better scheduling!
