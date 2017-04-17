@@ -4,8 +4,9 @@
 * Scheduling
 * ELF loading and execution
 * Blocking IO
+* Threading
 
 # Roadmap
-* Threading
 * LUA integration
-* Better scheduling!
+* UI Libraries
+* Improvements on memory footprint
